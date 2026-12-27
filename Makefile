@@ -59,7 +59,7 @@ SRCS = SRC/ft_is/ft_isalnum.c SRC/ft_is/ft_isalpha.c SRC/ft_is/ft_isascii.c \
 		SRC/ft_to/ft_atoi.c SRC/ft_to/ft_itoa.c SRC/ft_to/ft_tolower.c SRC/ft_to/ft_toupper.c \
 		SRC/ft_printf/ft_printf.c SRC/ft_printf/ft_print_char.c SRC/ft_printf/ft_print_hex.c \
 		SRC/ft_printf/ft_print_int.c SRC/ft_printf/ft_print_nbr_base.c \
-		SRC/ft_printf/ft_print_ptr.c SRC/ft_printf/ft_print_str.c SRC/ft_printf/ft_strlen.c
+		SRC/ft_printf/ft_print_ptr.c SRC/ft_printf/ft_print_str.c
 
 BONUS = SRC/ft_lst/ft_lstadd_back.c SRC/ft_lst/ft_lstadd_front.c SRC/ft_lst/ft_lstclear.c \
 		SRC/ft_lst/ft_lstdelone.c SRC/ft_lst/ft_lstiter.c SRC/ft_lst/ft_lstlast.c \
